@@ -1,0 +1,6 @@
+# Keep personal LinkedIn PDF (contains phone number) private on this computer
+Profile.pdf
+
+# OS files
+Thumbs.db
+.DS_Store
